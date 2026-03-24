@@ -90,6 +90,7 @@ fn main() {
 fn run_command(command: Commands) {
     println!("{:?}", command);
 }
+
 fn select_command() {
     println!("select");
 }
